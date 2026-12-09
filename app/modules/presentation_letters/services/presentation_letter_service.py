@@ -13,7 +13,7 @@ from uuid import uuid4
 
 from docx import Document as WordDocument
 from docx.shared import Mm
-from docxtpl import DocxTemplate, InlineImage, Listing, RichText
+from docform import DocxTemplate, InlineImage, Listing, RichText
 from fastapi import HTTPException, status
 
 from app.core.config import config
